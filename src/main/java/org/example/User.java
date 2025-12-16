@@ -1,17 +1,19 @@
 package org.example;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name = "users")
 public class User {
+    @Id
+    @GeneratedValue
     private int id;
     private String name;
     private String email;
     private String city;
-
-    public User(int id, String name, String email, String city) {
-        this.id = id;
-        this.name = name;
-        this.email = email;
-        this.city = city;
-    }
 
     public int getId() {
         return id;
